@@ -1,7 +1,7 @@
 {
   "name": "dsh-elastic-shield",
   "version": "0.1.0",
-  "description": "Zero-token Elasticsearch & OpenSearch query security auditor: flags raw req.body forwarded straight into ES DSL body/query, concatenated Painless script.source strings, unbounded size >= 10000 deep pagination, leading wildcard *term* DoS queries, and cleartext http:// cluster clients without TLS/auth, plus a safe ES query & pagination builder.",
+  "description": "Zero-token Elasticsearch & OpenSearch query security auditor: flags raw req.body forwarded into ES DSL queries, concatenated Painless scripts, deep pagination (size >= 10000), leading wildcard *term* DoS queries, and cleartext http:// clients, plus a safe ES query & pagination builder.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
